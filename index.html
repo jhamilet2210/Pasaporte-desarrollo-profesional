@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pasaporte al Desarrollo Profesional | DRTPE Amazonas</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6fb;
+      color: #243047;
+    }
+    header {
+      background: linear-gradient(120deg, #123b68, #176b83);
+      color: white;
+      padding: 24px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+    header h1 { font-size: 21px; }
+    header p { font-size: 12px; margin-top: 6px; opacity: .85; }
+    .tag {
+      background: #ffffff20;
+      border: 1px solid #ffffff55;
+      padding: 9px 14px;
+      border-radius: 30px;
+      font-size: 12px;
+    }
+    main { max-width: 1100px; margin: 35px auto; padding: 0 20px; }
+    .welcome {
+      background: white;
+      border-radius: 20px;
+      padding: 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      box-shadow: 0 8px 25px #183b6410;
+    }
+    .welcome h2 { font-size: 28px; margin-bottom: 12px; color: #173e69; }
+    .welcome p { color: #69758a; line-height: 1.6; }
+    .passport {
+      background: #e7f5f2;
+      color: #167b70;
+      border-radius: 18px;
+      padding: 20px;
+      min-width: 145px;
+      text-align: center;
+    }
+    .passport strong { display: block; font-size: 32px; }
+    .section-title { margin: 35px 0 18px; }
+    .section-title h2 { color: #173e69; font-size: 22px; }
+    .section-title p { color: #788397; margin-top: 7px; font-size: 14px; }
+    .progress {
+      background: white;
+      padding: 22px;
+      border-radius: 16px;
+      margin-top: 20px;
+      box-shadow: 0 5px 20px #183b640a;
+    }
+    .progress-top { display: flex; justify-content: space-between; margin-bottom: 12px; font-size: 14px; }
+    .bar { background: #e8edf4; height: 10px; border-radius: 20px; overflow: hidden; }
+    .bar span { display: block; width: 0%; height: 100%; background: #20a58e; }
+    .missions {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 17px;
+    }
+    .mission {
+      background: white;
+      padding: 22px;
+      border-radius: 17px;
+      border-top: 5px solid #20a58e;
+      box-shadow: 0 6px 20px #183b640b;
+    }
+    .mission:nth-child(2) { border-color: #e6a23c; }
+    .mission:nth-child(3) { border-color: #568bd7; }
+    .mission:nth-child(4) { border-color: #9b79c8; }
+    .mission:nth-child(5) { border-color: #df7186; }
+    .number { color: #8995a7; font-size: 12px; font-weight: bold; }
+    .mission h3 { margin: 13px 0 9px; font-size: 17px; }
+    .mission p { color: #778397; font-size: 13px; line-height: 1.5; min-height: 40px; }
+    .status {
+      display: inline-block;
+      margin-top: 18px;
+      background: #edf1f6;
+      color: #68758a;
+      padding: 7px 11px;
+      border-radius: 20px;
+      font-size: 11px;
+    }
+    .footer { text-align: center; color: #8993a4; font-size: 12px; padding: 35px 15px; }
+    @media(max-width:600px) {
+      .welcome { flex-direction: column; align-items: flex-start; }
+      .passport { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>DRTPE AMAZONAS</h1>
+      <p>Dirección Regional de Trabajo y Promoción del Empleo</p>
+    </div>
+    <span class="tag">PASAPORTE AL DESARROLLO PROFESIONAL</span>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <div>
+        <h2>¡Tu crecimiento comienza aquí!</h2>
+        <p>Un espacio para descubrir tus capacidades, asumir nuevos retos<br>
+        y demostrar todo lo que puedes aportar al servicio público.</p>
+      </div>
+      <div class="passport">
+        <strong>★</strong>
+        <span>Mi pasaporte profesional</span>
+      </div>
+    </section>
+
+    <section class="progress">
+      <div class="progress-top">
+        <strong>Mi avance</strong>
+        <span>0 de 5 misiones</span>
+      </div>
+      <div class="bar"><span></span></div>
+    </section>
+
+    <div class="section-title">
+      <h2>Un recorrido de cinco desafíos</h2>
+      <p>Cada misión es una oportunidad para aprender, proponer y dejar huella.</p>
+    </div>
+
+    <section class="missions">
+      <article class="mission">
+        <span class="number">MISIÓN 01</span>
+        <h3>Detectives del Servicio Público</h3>
+        <p>Identifica oportunidades para mejorar nuestro entorno laboral.</p>
+        <span class="status">Próximamente</span>
+      </article>
+      <article class="mission">
+        <span class="number">MISIÓN 02</span>
+        <h3>Desafío ENAP</h3>
+        <p>Demuestra iniciativa y compromiso con el aprendizaje.</p>
+        <span class="status">Bloqueada</span>
+      </article>
+      <article class="mission">
+        <span class="number">MISIÓN 03</span>
+        <h3>El Ciudadano Primero</h3>
+        <p>Propón mejoras para brindar una atención de calidad.</p>
+        <span class="status">Bloqueada</span>
+      </article>
+      <article class="mission">
+        <span class="number">MISIÓN 04</span>
+        <h3>Innovación sin Presupuesto</h3>
+        <p>Transforma una idea sencilla en una propuesta útil.</p>
+        <span class="status">Bloqueada</span>
+      </article>
+      <article class="mission">
+        <span class="number">MISIÓN 05</span>
+        <h3>El Servidor que Deja Huella</h3>
+        <p>Comparte una iniciativa que genere valor público.</p>
+        <span class="status">Bloqueada</span>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    DRTPE Amazonas · Pasaporte al Desarrollo Profesional
+  </footer>
+</body>
+</html>
